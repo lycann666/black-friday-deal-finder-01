@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayProof — Black Friday deals, checked</title>
+<meta name="description" content="56 Black Friday and Cyber Monday deals, each price-checked at its store on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">Friday<span>Proof</span></a>
+    <p class="tagline">Black Friday deals, checked — not just claimed.</p>
+  </div>
+</header>
+<div class="wrap">
+  <section class="hero">
+    <h1>Real Black Friday deals, checked today.</h1>
+    <p>Every price below was read at its store, or in a deals source that names the store, on <strong>27 Nov 2026</strong>. Each deal carries an honest verdict: a new low, a strong price, or a routine sale — and the evidence for it.</p>
+    <p class="stats" id="stats"></p>
+  </section>
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="q" type="search" placeholder="Search deals — try “airpods” or “oled”…" autocomplete="off" aria-label="Search deals">
+    <label>Category
+      <select id="category" aria-label="Filter by category"></select>
+    </label>
+    <label>Store
+      <select id="store" aria-label="Filter by store"></select>
+    </label>
+    <label>Verdict
+      <select id="verdict" aria-label="Filter by verdict"></select>
+    </label>
+    <label>Min. discount
+      <select id="mindisc" aria-label="Filter by minimum discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sort" aria-label="Sort deals">
+        <option value="discount">Biggest discount first</option>
+        <option value="saved">Most dollars saved</option>
+        <option value="newlow">New lows first</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+      </select>
+    </label>
+  </section>
+  <p class="count" id="count" role="status"></p>
+  <main id="app" aria-live="polite"></main>
+  <footer class="foot">
+    <h2>How these prices were checked</h2>
+    <p>An agent read each price at the store or in a deals source that names the store on 27 Nov 2026 (see the source line on every deal). “Was” is the usual price the same source showed. Discounts are computed from the two prices, so they always add up. Prices move during Black Friday — always confirm the price at checkout before you buy.</p>
+    <p class="legend"><strong>Verdicts:</strong> <span class="badge v-new-low">NEW LOW</span> lowest price ever tracked · <span class="badge v-strong">STRONG DEAL</span> deep cut, close to the best ever · <span class="badge v-routine">ROUTINE SALE</span> a real but small cut · <span class="badge v-inflated">INFLATED</span> sale price near the usual price — none listed here.</p>
+    <p class="fine">FridayProof is an independent deal finder. It is not affiliated with any store named here. Store links go to the product at that store.</p>
+  </footer>
+</div>
+</body>
+</html>
